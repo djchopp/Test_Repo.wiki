@@ -17,4 +17,4 @@ Below are the basic steps to start from scratch:
     * Create the readme ```touch README.md```
     * Edit the readme to add neccesary info ```nano README.md```
         * Add name, email address, and a favorite or interesting quote.
-        * After you have made your changes hit ctrl-x to exit nano, 'Y' to save changes, and enter to accept the name.
+        * After you have made your changes hit ctrl-x to exit nano, 'y' to save changes, and enter to accept the name.
