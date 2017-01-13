@@ -1,12 +1,14 @@
 Welcome to the Test_Repo wiki!
 
+Good basic git command reference: [link](http://rogerdudler.github.io/git-guide/ "LINK").
+
 Below are the basic steps to start from scratch:
 
 1. Either create a new repository, or clone one created by a team member. If you have not already done so, create a directory to hold your repos, I created a folder named "EE5900_Repos" in my home directory. I have created the repository in this case so we will use the clone command. Finally change directory into the repo you just cloned.
     * Make the directory ```mkdir ~/EE5900_Repos```
     * Clone the repo ```git clone https://github.com/djchopp/Test_Repo.git```
     * Go into the repo ```cd Test_Repo```
-2. Next, set up the remote for this specific repo. This you will use this to tell what repository you want to work with. I used the name "ptest_origin" but you can use whatever name you want.
+2. Next, set up the remote for this specific repo. This you will use this to tell what repository you want to work with. I used the name "ptest_origin" but you can use whatever name you want, however it must be unique for each repo you use.
     * Set up the remote ```git remote add ptest_origin https://github.com/djchopp/Test_Repo.git```
 3. Make a branch to work in. You will work in this branch until you are finished and then will merge your changes into the master. I used the name "dereks_branch", but you should name it something that identifies it as your branch. Finally push your new branch to the repo using the remote name and branch name you specified.
     * Create a branch ```git checkout -b dereks_branch```
