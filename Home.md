@@ -18,3 +18,8 @@ Below are the basic steps to start from scratch:
     * Edit the readme to add neccesary info ```nano README.md```
         * Add name, email address, and a favorite or interesting quote.
         * After you have made your changes hit ctrl-x to exit nano, 'y' to save changes, and enter to accept the name.
+5. Add your newly made files to git, commit them (change the message to be something meaningful to this commit), and push them to the repo.
+    * Add new files to git ```git add .```
+    * Commit the changes ```git commit -m "Added readme for Derek"```
+    * Push the changes to the repo ```git push ptest_origin dereks_branch```
+
