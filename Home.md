@@ -25,3 +25,5 @@ Below are the basic steps to start from scratch:
     * Commit the changes ```git commit -m "Added readme for Derek"```
     * Push the changes to the repo ```git push ptest_origin dereks_branch```
 
+Commit and push changes for the tutorials.
+
